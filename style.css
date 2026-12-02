@@ -19,7 +19,7 @@ body{
 }
 .calculator{
     width: 320px;
-    max-width: 90%;
+    max-width: 80%;
     background: #e0b7dc;
     padding: 20px;
     border-radius: 15px;
@@ -42,7 +42,7 @@ body{
 }
 button{
     width: 100%;
-    min-height: 55px;
+    min-height: 40px;
     font-size: 20px;
     border: none;
     padding: 5px;
@@ -135,7 +135,7 @@ button:active{
 /* making responsive */
 @media screen and (max-width: 480px) {
     .calculator{
-        width: 90%;
+        width: 80%;
         padding: 15px;
     }
     #display{
@@ -146,8 +146,8 @@ button:active{
         gap: 8px;
     }
     button{
-        min-height: 50px;
-        font-size: 18px;
+        min-height: 40px;
+        font-size: 16px;
     }
     .shape1{
         width: 100px;
