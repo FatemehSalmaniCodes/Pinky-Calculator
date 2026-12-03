@@ -49,7 +49,8 @@ function divide(a,b)
 // calculate
 function calculate()
 {
-    secondNumber.value.split(operator.value)[1];
+    let second = display.value.slice(firstNumber.value.lenght+1);
+    secondNumber.value = second;
 
     let a = Number(firstNumber.value);
     let b = Number(secondNumber.value);
