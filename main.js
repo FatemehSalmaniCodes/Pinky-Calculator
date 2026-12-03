@@ -49,7 +49,7 @@ function divide(a,b)
 // calculate
 function calculate()
 {
-    let second = display.value.slice(firstNumber.value.lenght+1);
+    let second = display.value.slice(firstNumber.value.length+1);
     secondNumber.value = second;
 
     let a = Number(firstNumber.value);
