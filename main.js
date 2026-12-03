@@ -15,7 +15,7 @@ function setOperator(op)
 {
     firstNumber.value = display.value;
     operator.value = op;
-    display.value ="";
+    display.value += op;
 }
 
 // sum
@@ -49,7 +49,7 @@ function divide(a,b)
 // calculate
 function calculate()
 {
-    secondNumber.value = display.value;
+    secondNumber.value.split(operator.value)[1];
 
     let a = Number(firstNumber.value);
     let b = Number(secondNumber.value);
